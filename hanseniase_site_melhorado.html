@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hanseníase - Informações Educativas</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fafafa;color:#123}
+    .wrap{max-width:900px;margin:0 auto;padding:20px}
+    header{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+    header h1{margin:0;font-size:26px}
+    header p{margin:0;font-size:13px;color:#555}
+    .hero{background:#fff;border-radius:12px;padding:20px;box-shadow:0 3px 10px rgba(0,0,0,.08);margin-bottom:20px}
+    .hero h2{margin-top:0}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    @media(max-width:700px){.grid{grid-template-columns:1fr}}
+    h3{margin-top:0}
+    .card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+    .gallery{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+    .img-card{flex:1 1 200px;background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.05);padding:8px;text-align:center}
+    .img-caption{font-size:13px;color:#555;margin-top:6px}
+    footer{text-align:center;font-size:13px;color:#666;margin:30px 0}
+    svg{max-width:100%;height:auto}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><strong style="font-size:24px;color:#1a5">✚</strong></div>
+    <div>
+      <h1>Aprenda sobre Hanseníase</h1>
+      <p>Explicação simples, com imagens claras</p>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h2>O que é?</h2>
+    <p>A hanseníase é uma doença infecciosa causada pela bactéria <em>Mycobacterium leprae</em>. Afeta a pele e os nervos periféricos. Tem cura e tratamento gratuito.</p>
+  </div>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Sintomas principais</h3>
+        <ul>
+          <li>Manchas esbranquiçadas ou avermelhadas na pele com perda de sensibilidade.</li>
+          <li>Dormência em mãos e pés.</li>
+          <li>Nódulos ou caroços.</li>
+          <li>Fraqueza muscular.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tratamento</h3>
+        <p>É feito com poliquimioterapia (PQT), fornecida gratuitamente pelo SUS. Quando iniciado cedo:</p>
+        <ul>
+          <li>Cura o paciente.</li>
+          <li>Interrompe a transmissão.</li>
+          <li>Previne sequelas.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3 style="margin-top:30px">Imagens explicativas</h3>
+  <div class="gallery">
+
+    <div class="img-card">
+      <!-- Lesão na pele mais clara -->
+      <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="150" rx="12" fill="#fdfdfd"/>
+        <circle cx="100" cy="75" r="50" fill="#f8d7b5" stroke="#c96" stroke-width="2"/>
+        <circle cx="100" cy="75" r="22" fill="#fbe9d5" stroke="#a55" stroke-width="3" />
+      </svg>
+      <div class="img-caption">Mancha clara na pele (lesão típica)</div>
+    </div>
+
+    <div class="img-card">
+      <!-- Bactéria em forma de bastonetes -->
+      <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="150" rx="12" fill="#fdfdfd"/>
+        <g stroke="#114b66" stroke-width="5" stroke-linecap="round">
+          <line x1="60" y1="50" x2="90" y2="70"/>
+          <line x1="80" y1="90" x2="120" y2="110"/>
+          <line x1="120" y1="40" x2="150" y2="60"/>
+          <line x1="50" y1="110" x2="85" y2="120"/>
+        </g>
+      </svg>
+      <div class="img-caption">Bacilos (forma da bactéria)</div>
+    </div>
+
+    <div class="img-card">
+      <!-- Mãos com manchas -->
+      <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="150" rx="12" fill="#fdfdfd"/>
+        <path d="M80 120c0-40 0-70 10-80s20 10 20 30v50h-30z" fill="#f8d7b5" stroke="#114b66" stroke-width="2"/>
+        <circle cx="95" cy="90" r="10" fill="#fbe9d5" stroke="#a55" stroke-width="2"/>
+      </svg>
+      <div class="img-caption">Mãos/pés com dormência e manchas</div>
+    </div>
+
+    <div class="img-card">
+      <!-- Médico claro -->
+      <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="150" rx="12" fill="#fdfdfd"/>
+        <circle cx="100" cy="55" r="25" fill="#f8d7b5" stroke="#114b66" stroke-width="2"/>
+        <rect x="75" y="85" width="50" height="40" rx="10" fill="#fff" stroke="#114b66" stroke-width="2"/>
+        <circle cx="90" cy="105" r="6" fill="none" stroke="#114b66" stroke-width="2"/>
+        <line x1="90" y1="111" x2="90" y2="120" stroke="#114b66" stroke-width="2"/>
+      </svg>
+      <div class="img-caption">Procure atendimento médico</div>
+    </div>
+
+  </div>
+
+  <footer>
+    Este conteúdo é apenas educativo. Procure sempre orientação médica oficial.
+  </footer>
+</div>
+</body>
+</html>
